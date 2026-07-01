@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>K.Airi! Song Request</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div id="musicPopup" class="musicPopup">
+
+            <img id="musicCover"
+            src="kessoku.png"
+            class="musicCover">
+
+            <div class="musicInfo">
+
+                <div id="musicTitle"
+                class="musicTitle">
+                    If I Could Be A Constellation
+                </div>
+
+                <div id="musicArtist"
+                class="musicArtist">
+                    Kessoku Band
+                </div>
+
+            </div>
+
+        </div>
+
+        <form id="requestForm" class="card">
+
+            <div class="profileHeader">
+
+                <div class="avatarWrapper">
+
+                    <img src="profile.png"
+                    class="profileAvatar"
+                    draggable="false">
+
+                    <div class="imageProtect"></div>
+
+                </div>
+
+                <div class="profileInfo">
+
+                    <h2>K.Airi!</h2>
+                    <p>Song Request</p>
+
+                </div>
+
+            </div>
+
+            <input
+            type="text"
+            id="from_name"
+            placeholder="👤 Your Name"
+            required>
+
+            <input
+            type="email"
+            id="from_email"
+            placeholder="📧 Your Email"
+            pattern="^[^\s@]+@[^\s@]+\.[^\s@]{2,}$"
+            required>
+
+            <input
+            type="text"
+            id="song_name"
+            placeholder="🎵 Song Title"
+            required>
+
+            <textarea
+            id="message"
+            placeholder="💬 Your Message (Optional)"
+            autocomplete="off"
+            autocorrect="off"
+            autocapitalize="off"
+            spellcheck="false"></textarea>
+
+            <button
+            type="submit"
+            id="sendButton">
+
+                ✈️ Send Request
+
+            </button>
+
+        </form>
+
+        <div class="socialContainer">
+
+            <a href="https://youtube.com/@kitagawaairi?si=7XUOBNLdGLckwp7H"
+            target="_blank"
+            class="socialCard">
+
+                <img src="youtube.png"
+                class="socialIcon">
+
+                <div>
+
+                    <h3>YouTube</h3>
+                    <p>K.Airi! Channel</p>
+
+                </div>
+
+            </a>
+
+            <a href="https://www.tiktok.com/@itssairiiii"
+            target="_blank"
+            class="socialCard">
+
+                <img src="tiktok.png"
+                class="socialIcon">
+
+                <div>
+
+                    <h3>TikTok</h3>
+                    <p>@K.Airi!</p>
+
+                </div>
+
+            </a>
+
+            <a href="https://www.instagram.com/airikitagawa24"
+            target="_blank"
+            class="socialCard">
+
+                <img src="instagram.png"
+                class="socialIcon">
+
+                <div>
+
+                    <h3>Instagram</h3>
+                    <p>@K.Airi!</p>
+
+                </div>
+
+            </a>
+
+            <a href="https://wa.me/6283140697628"
+            target="_blank"
+            class="socialCard">
+
+                <img src="whatsapp.png"
+                class="socialIcon">
+
+                <div>
+
+                    <h3>WhatsApp</h3>
+                    <p>Contact Me</p>
+
+                </div>
+
+            </a>
+
+            <a href="https://whatsapp.com/channel/0029Vb82ew2Likg8DzlJpm40"
+            target="_blank"
+            class="socialCard">
+
+                <img src="whatsapp_channel.png"
+                class="socialIcon">
+
+                <div>
+
+                    <h3>WhatsApp Channel</h3>
+                    <p>Join Our Channel</p>
+
+                </div>
+
+            </a>
+
+            <a href="https://sociabuzz.com/anda-editzz127/?_ref=linkbio"
+            target="_blank"
+            class="socialCard">
+
+                <img src="donate.png"
+                class="socialIcon">
+
+                <div>
+
+                    <h3>Donation</h3>
+                    <p>Support Me</p>
+
+                </div>
+
+            </a>
+
+        </div>
+
+        <div class="copyright">
+            © K.Airi! Request Music Cover 2026
+        </div>
+
+    </div>
+
+    <button id="musicButton" class="musicOff">
+        🔇
+    </button>
+
+    <audio id="bgm"></audio>
+
+    <audio id="sendSound"
+    src="send.mp3"></audio>
+
+    <div id="successPopup">
+
+        <img src="profile.png"
+        class="popupAvatarSmall">
+
+        <div>
+
+            <div class="popupName">
+                K.Airi!
+            </div>
+
+            <div class="popupText">
+                Your request has been successfully delivered.
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
